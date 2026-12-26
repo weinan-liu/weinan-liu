@@ -24,10 +24,9 @@ Platform, Infrastructure, and Test Infrastructure Engineer with **20 years in so
 
 ### Featured Repositories
 
-| Repository | Stack | What It Solves | CI |
+| Repository | Stack | What It Solves | Verification |
 |---|---|---|---|
-| [**k8s-secrets-blueprint**](https://github.com/weinan-liu/k8s-secrets-blueprint) | Go · K8s · ESO · SOPS | Pragmatic K8s secrets architecture (Tier 1 SOPS+Age, Tier 2 ESO+IRSA/OIDC, `tmpfs` mounts) + `k8s-secret-audit` Go CI CLI (6 rules) | [![CI](https://github.com/weinan-liu/k8s-secrets-blueprint/actions/workflows/ci.yml/badge.svg)](https://github.com/weinan-liu/k8s-secrets-blueprint/actions/workflows/ci.yml) |
-| [**k8s-preflight**](https://github.com/weinan-liu/k8s-preflight) | Go · OpenShift · K8s | Fast CI pre-flight CLI catching OpenShift/MicroShift `restricted-v2` SCC & K8s reliability gaps (`PF001` to `PF008`) before deploy | [![CI](https://github.com/weinan-liu/k8s-preflight/actions/workflows/ci.yml/badge.svg)](https://github.com/weinan-liu/k8s-preflight/actions/workflows/ci.yml) |
+| [**k8s-preflight**](https://github.com/weinan-liu/k8s-preflight) | Go · K8s Admission · CEL · `kind` | Production Kubernetes `ValidatingAdmissionWebhook` (atomic TLS hot-reload, `/metrics`, anti-deadlock) + K8s 1.30+ CEL Policy + 14-rule OpenShift `restricted-v2` / Reliability / Secrets CI & SARIF engine (`36.9 µs/op`) | [![CI](https://github.com/weinan-liu/k8s-preflight/actions/workflows/ci.yml/badge.svg)](https://github.com/weinan-liu/k8s-preflight/actions/workflows/ci.yml) (`race` · `bench` · `fuzz` · `kind` v1.31 E2E) |
 | [**ai-devops-guardrails**](https://github.com/weinan-liu/ai-devops-guardrails) | Python · Architecture | Conflict-free multi-agent engineering patterns: single-writer inbox reconciliation, explicit ID ownership & secret-scanning pre-flight validator | Zero-dep CLI |
 
 ---
